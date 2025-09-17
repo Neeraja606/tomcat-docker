@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1758098575,,"wq"
+|2,0,1758126588,,"wq"
 :q!
 |2,0,1757929045,,"q!"
 
@@ -30,30 +30,54 @@
 |3,1,36,0,1,0,1757929075,"dveserver"
 
 # File marks:
-'0  14  95  ~/.ssh/authorized_keys
-|4,48,14,95,1758098575,"~/.ssh/authorized_keys"
-'1  12  0  ~/.ssh/authorized_keys
-|4,49,12,0,1758025894,"~/.ssh/authorized_keys"
-'2  12  0  ~/.ssh/authorized_keys
-|4,50,12,0,1758025894,"~/.ssh/authorized_keys"
-'3  1  5  /etc/hostname
-|4,51,1,5,1757929100,"/etc/hostname"
-'4  1  0  /etc/hostname/
-|4,52,1,0,1757929045,"/etc/hostname/"
-'5  9  95  ~/.ssh/authorized_keys
-|4,53,9,95,1757869683,"~/.ssh/authorized_keys"
-'6  9  95  ~/.ssh/authorized_keys
-|4,54,9,95,1757869683,"~/.ssh/authorized_keys"
-'7  9  95  ~/.ssh/authorized_keys
-|4,55,9,95,1757869683,"~/.ssh/authorized_keys"
-'8  9  95  ~/.ssh/authorized_keys
-|4,56,9,95,1757869683,"~/.ssh/authorized_keys"
-'9  7  65  ~/.ssh/authorized_keys
-|4,57,7,65,1757859134,"~/.ssh/authorized_keys"
+'0  20  95  ~/.ssh/authorized_keys
+|4,48,20,95,1758126588,"~/.ssh/authorized_keys"
+'1  19  0  ~/.ssh/authorized_keys
+|4,49,19,0,1758109877,"~/.ssh/authorized_keys"
+'2  19  0  ~/.ssh/authorized_keys
+|4,50,19,0,1758109877,"~/.ssh/authorized_keys"
+'3  16  95  ~/.ssh/authorized_keys
+|4,51,16,95,1758103772,"~/.ssh/authorized_keys"
+'4  16  95  ~/.ssh/authorized_keys
+|4,52,16,95,1758103772,"~/.ssh/authorized_keys"
+'5  16  95  ~/.ssh/authorized_keys
+|4,53,16,95,1758103772,"~/.ssh/authorized_keys"
+'6  16  95  ~/.ssh/authorized_keys
+|4,54,16,95,1758103772,"~/.ssh/authorized_keys"
+'7  14  95  ~/.ssh/authorized_keys
+|4,55,14,95,1758098575,"~/.ssh/authorized_keys"
+'8  14  95  ~/.ssh/authorized_keys
+|4,56,14,95,1758098575,"~/.ssh/authorized_keys"
+'9  14  95  ~/.ssh/authorized_keys
+|4,57,14,95,1758098575,"~/.ssh/authorized_keys"
 
 # Jumplist (newest first):
+-'  20  95  ~/.ssh/authorized_keys
+|4,39,20,95,1758126588,"~/.ssh/authorized_keys"
+-'  19  0  ~/.ssh/authorized_keys
+|4,39,19,0,1758126580,"~/.ssh/authorized_keys"
+-'  19  0  ~/.ssh/authorized_keys
+|4,39,19,0,1758109877,"~/.ssh/authorized_keys"
+-'  16  95  ~/.ssh/authorized_keys
+|4,39,16,95,1758109863,"~/.ssh/authorized_keys"
+-'  16  95  ~/.ssh/authorized_keys
+|4,39,16,95,1758109863,"~/.ssh/authorized_keys"
+-'  16  95  ~/.ssh/authorized_keys
+|4,39,16,95,1758103772,"~/.ssh/authorized_keys"
+-'  14  95  ~/.ssh/authorized_keys
+|4,39,14,95,1758103756,"~/.ssh/authorized_keys"
+-'  14  95  ~/.ssh/authorized_keys
+|4,39,14,95,1758103756,"~/.ssh/authorized_keys"
+-'  14  95  ~/.ssh/authorized_keys
+|4,39,14,95,1758103756,"~/.ssh/authorized_keys"
 -'  14  95  ~/.ssh/authorized_keys
 |4,39,14,95,1758098575,"~/.ssh/authorized_keys"
+-'  12  0  ~/.ssh/authorized_keys
+|4,39,12,0,1758098565,"~/.ssh/authorized_keys"
+-'  12  0  ~/.ssh/authorized_keys
+|4,39,12,0,1758098565,"~/.ssh/authorized_keys"
+-'  12  0  ~/.ssh/authorized_keys
+|4,39,12,0,1758098565,"~/.ssh/authorized_keys"
 -'  12  0  ~/.ssh/authorized_keys
 |4,39,12,0,1758098565,"~/.ssh/authorized_keys"
 -'  12  0  ~/.ssh/authorized_keys
@@ -62,6 +86,68 @@
 |4,39,9,95,1758025882,"~/.ssh/authorized_keys"
 -'  9  95  ~/.ssh/authorized_keys
 |4,39,9,95,1758025882,"~/.ssh/authorized_keys"
+-'  9  95  ~/.ssh/authorized_keys
+|4,39,9,95,1758025882,"~/.ssh/authorized_keys"
+-'  9  95  ~/.ssh/authorized_keys
+|4,39,9,95,1758025882,"~/.ssh/authorized_keys"
+-'  9  95  ~/.ssh/authorized_keys
+|4,39,9,95,1758025882,"~/.ssh/authorized_keys"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
+-'  1  5  /etc/hostname
+|4,39,1,5,1757929100,"/etc/hostname"
 -'  1  5  /etc/hostname
 |4,39,1,5,1757929100,"/etc/hostname"
 -'  1  5  /etc/hostname
@@ -86,187 +172,104 @@
 |4,39,1,0,1757929045,"/etc/hostname/"
 -'  1  0  /etc/hostname/
 |4,39,1,0,1757929045,"/etc/hostname/"
--'  9  95  ~/.ssh/authorized_keys
-|4,39,9,95,1757869683,"~/.ssh/authorized_keys"
--'  9  95  ~/.ssh/authorized_keys
-|4,39,9,95,1757869683,"~/.ssh/authorized_keys"
--'  9  95  ~/.ssh/authorized_keys
-|4,39,9,95,1757869683,"~/.ssh/authorized_keys"
--'  9  95  ~/.ssh/authorized_keys
-|4,39,9,95,1757869683,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757869646,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757869646,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757869646,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757869646,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757869646,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757869646,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757859134,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757859134,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757859134,"~/.ssh/authorized_keys"
--'  7  65  ~/.ssh/authorized_keys
-|4,39,7,65,1757859134,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757859123,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856584,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856584,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856584,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856584,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856313,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856313,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856313,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757856313,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757855925,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757855925,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757855925,"~/.ssh/authorized_keys"
--'  6  65  ~/.ssh/authorized_keys
-|4,39,6,65,1757855925,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757855911,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757842993,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757842993,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757842993,"~/.ssh/authorized_keys"
--'  4  95  ~/.ssh/authorized_keys
-|4,39,4,95,1757842993,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
--'  2  95  ~/.ssh/authorized_keys
-|4,39,2,95,1757842980,"~/.ssh/authorized_keys"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
+-'  1  0  /etc/hostname/
+|4,39,1,0,1757929045,"/etc/hostname/"
 
 # History of marks within files (newest to oldest):
 
 > ~/.ssh/authorized_keys
-	*	1758098573	0
-	"	14	95
-	^	14	96
-	.	14	95
+	*	1758126586	0
+	"	20	95
+	^	20	96
+	.	20	95
 	+	2	96
 	+	4	96
 	+	6	66
 	+	7	66
 	+	9	96
 	+	11	568
-	+	14	95
+	+	14	96
+	+	16	96
+	+	18	96
+	+	20	95
 
 > /etc/hostname
 	*	1757929097	0
